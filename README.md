@@ -1,7 +1,7 @@
 # Hi 👋 My name is Sérgio Pavanelli
 
 - 🌍 I'm based in Belo Horizonte, MG, Brazil.
-- 🏥 I'm currently developing healthcare software solutions at EBSERH/HC-UFMG using **C#**.
+- 🏥 I'm currently developing healthcare software solutions at EBSERH/HC-UFMG with **C#**, **Python**, **PostgreSQL** and **Docker**.
 - 🎓 B.Sc. in Computer Science from UNIBH (Class of 2026).
 - 📚 Postgraduate specializations in **Software Engineering**, **Information Security**, **Data Science & AI**, and **Database Administration** — always looking for the next one.
 - 📫 You can reach me via my social media, such as LinkedIn and Instagram.
