@@ -1,8 +1,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e60d6f19-a0b5-4c02-a65f-a4bb95f1a727" width="100%" alt="Animated pixel art space banner" />
   <br />
-  <sub>Banner art: <a href="https://opengameart.org/content/space-background-3">Space Background</a> by Luis Zuno (<a href="https://ansimuz.com">@ansimuz</a>), CC0</sub>
-</p>
+  </p>
 
 # Hi 👋 My name is Sérgio Pavanelli
 
