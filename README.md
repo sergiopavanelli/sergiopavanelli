@@ -1,3 +1,4 @@
+<img width="816" height="272" alt="space-banner" src="https://github.com/user-attachments/assets/e60d6f19-a0b5-4c02-a65f-a4bb95f1a727" />
 # Hi 👋 My name is Sérgio Pavanelli
 
 - 🌍 I'm based in Belo Horizonte, MG, Brazil.
